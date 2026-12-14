@@ -1,0 +1,69 @@
+<p align="center"><img src="Capcom-ZN1.png" width="521" alt="EmDav Capcom ZN-1 five-game collection"></p>
+
+# Capcom ZN-1 for Analogue Pocket
+
+**EmDav · v0.3.0 · Early Release**
+
+Five arcade games share one FPGA design. Each has its own **Arcade** entry. **Arcade Multi → Capcom ZN-1** opens a five-game menu. All five games were playtested on a physical Analogue Pocket with the same bitstream. The new menu packaging has passed package validation and still needs an on-device menu test.
+
+[Download the Pocket package](https://github.com/emdavfpga-code/openFPGA-Capcom-ZN1/releases/download/v0.3.0/EmDav-Capcom-ZN1-Pocket-v0.3.0.zip) · [Source and release notes](https://github.com/emdavfpga-code/openFPGA-Capcom-ZN1/releases/tag/v0.3.0)
+
+## Pocket screenshots
+
+Captured directly on the handheld. The red DBG marker comes from the Pocket's developer mode.
+
+| Game | Title | Gameplay |
+| --- | --- | --- |
+| Street Fighter EX | ![Street Fighter EX title](sfex-title.png) | ![Ken and Ryu ready for round one](sfex-play.png) |
+| Street Fighter EX Plus | ![Street Fighter EX Plus title](sfexp-title.png) | ![Street Fighter EX Plus match](sfexp-play.png) |
+| Star Gladiator | ![Star Gladiator title](star-title.png) | ![Hayato versus June](star-play.png) |
+| Battle Arena Toshinden 2 | ![Toshinden 2 title](ts2-title.png) | ![Eiji versus Gaia](ts2-play.png) |
+| Gallop Racer | ![Gallop Racer title](gallop-title.png) | ![Gallop Racer from the saddle](gallop-play.png) |
+
+<details><summary>Gallop Racer · Horse selection and course preview</summary>
+
+| Choose a horse | Preview the course |
+| --- | --- |
+| ![Gallop Racer field](gallop-select.png) | ![Gallop Racer course](gallop-track.png) |
+
+</details>
+
+## Installation
+
+1. Extract the **Pocket** ZIP to your microSD root. Merge the Assets, Cores, Platforms and Tools folders. Enable platform grouping to see Arcade and Arcade Multi.
+2. Supply your own dumps. Game ROMs, BIOS, security data and DSP firmware are excluded. Each game requires the Capcom ZN-1 BIOS set `coh1000c.zip` containing `m534002c-13.ic353` and `cp01.ic652`, plus the 24,576-byte `dl-1425.bin` for this fixed loader layout. The packer also accepts these files loose.
+3. Use Python 3.9 or newer to run [pack.py](pack.py) from the Tools/CapcomZN1 folder. Pass the game ID followed by the archives or loose files. Include the parent set if your clone lacks shared files. The packer checks contents by CRC32 and verifies the finished SHA-256 against the exact playtested image.
+
+| Game | ID | Typical input | Game key | Output |
+| --- | --- | --- | --- | --- |
+| Street Fighter EX (USA) | sfexu | sfexu.zip + sfex.zip | cp04 | sfexu.rom |
+| Street Fighter EX Plus (USA) | sfexp | sfexp.zip | cp04 | sfexp.rom |
+| Star Gladiator (USA) | starglad | starglad.zip | cp03 | starglad.rom |
+| Battle Arena Toshinden 2 (Europe) | ts2 | ts2.zip | cp02 | ts2.rom |
+| Gallop Racer (English) | glpracr | glpracr.zip | cp05 | glpracr.rom |
+
+For example, from a folder containing the input files, with the card mounted as D on Windows, run
+
+```powershell
+python D:/Tools/CapcomZN1/pack.py sfexp sfexp.zip coh1000c.zip dl-1425.bin --root D:/
+```
+
+If the key is a separate file, add its filename after the archives. Repeat for each game. The `--root` option puts a verified copy in each menu's folder and refuses to replace different files. Without it, the packer creates one image in the current folder. Each image is 30,679,056 bytes.
+
+For manual installation, put each image in `Assets/capzn1/common/` for Arcade Multi and in its individual `Assets/<platform>/common/` folder for Arcade. In table order the platform IDs are `zn1sfex`, `zn1sfexp`, `zn1star`, `zn1ts2` and `zn1gall`.
+
+## Controls
+
+**Select** inserts a credit. **Start** begins play. Use the D-pad for movement and A, B, X, Y, L and R for buttons 1–6. Functions vary by game. Sleep is disabled.
+
+## Early Release limitations
+
+- The five tests reached gameplay and exited normally. Pocket debug logs do not measure gameplay FPS or prove long-term stability.
+- Quartus timing closure is incomplete. Worst reported slack was −9.907 ns setup, −0.106 ns hold and −5.089 ns reset recovery. Some paths remain unconstrained. Results may vary across devices and temperatures.
+- Movie decoding is disabled. Some attract sequences may display incorrectly. The simplified SPU omits full envelopes, interpolation and reverb. Gallop Racer uses SPU audio only.
+
+## Credits and source
+
+Analogue Pocket port and packaging by **EmDav**. Based on [XelaNotPu's ZN-1 Capcom MiSTer core](https://github.com/XelaNotPu/ZN1-Capcom_MiSTer), [Robert Peip's PSX_MiSTer](https://github.com/MiSTer-devel/PSX_MiSTer) and [GuardianSoul's Pocket PlayStation work](https://github.com/GuardianSoul/openfpga-PlayStation). Thanks to Jose Tejada for JTDSP16, the T80 authors and the MiSTer contributors.
+
+The combined FPGA work is GPL-3.0-or-later. Individual components retain their notices. Download the **EmDav-Capcom-ZN1-Source-v0.3.0-r1.zip** release asset for the Quartus project and build instructions. Game titles, artwork and trademarks belong to their respective owners.
