@@ -2,11 +2,11 @@
 
 # Capcom ZN-1 for Analogue Pocket
 
-**EmDav · v0.3.0 · Early Release**
+**EmDav · v0.3.1 · Early Release**
 
-Five arcade games share one FPGA design. Each has its own **Arcade** entry. **Arcade Multi → Capcom ZN-1** opens a five-game menu. All five games were playtested on a physical Analogue Pocket with the same bitstream. The new menu packaging has passed package validation and still needs an on-device menu test.
+Five arcade games share one FPGA design. Each has its own **Arcade** entry. **Arcade Multi → Capcom ZN-1** opens a five-game menu. All five games were playtested on a physical Analogue Pocket with the same bitstream. All five also start from the Capcom ZN-1 menu on a physical Pocket in v0.3.1.
 
-[Download the Pocket package](https://github.com/emdavfpga-code/openFPGA-Capcom-ZN1/releases/download/v0.3.0/EmDav-Capcom-ZN1-Pocket-v0.3.0.zip) · [Source and release notes](https://github.com/emdavfpga-code/openFPGA-Capcom-ZN1/releases/tag/v0.3.0)
+[Download the Pocket package](https://github.com/emdavfpga-code/openFPGA-Capcom-ZN1/releases/download/v0.3.1/EmDav-Capcom-ZN1-Pocket-v0.3.1.zip) · [Source and release notes](https://github.com/emdavfpga-code/openFPGA-Capcom-ZN1/releases/tag/v0.3.1)
 
 ## Pocket screenshots
 
