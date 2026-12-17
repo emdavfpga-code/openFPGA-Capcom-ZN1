@@ -1,0 +1,26 @@
+<misterromdescription>
+  <name>Street Fighter EX (USA)</name>
+  <setname>sfexu</setname>
+  <rbf>CapcomZN1</rbf>
+  <year>1996</year>
+  <manufacturer>Capcom / Arika</manufacturer>
+  <rom index="0" zip="sfexu.zip|sfex.zip|sfexp.zip|coh1000c.zip|qsound_hle.zip|qsound.zip" md5="0bcd3b9c5053d1406d4388cff67e91fc">
+    <!-- BIOS, region ROM, program and graphics banks -->
+    <part name="m534002c-13.ic353" crc="50033af6"/>
+    <part name="sfeu-04b" crc="de02bd29"/>
+    <part name="sfe-05m.3h" crc="eab781fe"/>
+    <part name="sfe-06m.4h" crc="999de60c"/>
+    <part name="sfe-07m.5h" crc="76117b0a"/>
+    <part name="sfe-08m.2k" crc="a36bbec5"/>
+    <part name="sfe-09m.3k" crc="62c424cc"/>
+    <part name="sfe-10m.4k" crc="83791a8b"/>
+    <!-- Sound CPU and samples -->
+    <part name="sfe_02.2e" crc="1908475c"/>
+    <part name="sfe_03.3e" crc="95c1e2e0"/>
+    <part name="sfe-01m.3b" crc="f5afff0d"/>
+    <!-- QSound DSP program (first 8 KB), then security keys -->
+    <part name="dl-1425.bin" crc="d6cf5ef5" length="0x2000"/>
+    <part name="cp01.ic652" crc="bb7ba033"/>
+    <part name="cp04" crc="e0dc24ae"/>
+  </rom>
+</misterromdescription>

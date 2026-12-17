@@ -52,6 +52,19 @@ If the key is a separate file, add its filename after the archives. Repeat for e
 
 For manual installation, put each image in `Assets/capzn1/common/` for Arcade Multi and in its individual `Assets/<platform>/common/` folder for Arcade. In table order the platform IDs are `zn1sfex`, `zn1sfexp`, `zn1star`, `zn1ts2` and `zn1gall`.
 
+### Building with MRA files
+
+You can use the files in the [mra](mra) folder with [mra-tools-c](https://github.com/mist-devel/mra-tools-c) instead of `pack.py`. Both produce the same images.
+
+1. Put the game ZIPs from the table, `coh1000c.zip` and `qsound_hle.zip` (containing `dl-1425.bin`) in one folder. Each game key must be inside one of the ZIPs. For Street Fighter EX, `cp04` can also come from `sfexp.zip`.
+2. Run the tool for each game. Replace `roms` with your ZIP folder and `D:/` with your card.
+
+```powershell
+./mra.exe -v -z roms -O D:/Assets/capzn1/common "mra/Street Fighter EX Plus (USA).mra"
+```
+
+3. Check for `MD5s match!`. If you see `part not found` or `md5 mismatch`, delete the output and check your files, because the tool saves the image even when it is wrong. A warning that `qsound.zip` was not found is normal if you use `qsound_hle.zip`.
+4. For the individual Arcade entries, copy each image to its `Assets/<platform>/common/` folder.
 ## Controls
 
 **Select** inserts a credit. **Start** begins play. Use the D-pad for movement and A, B, X, Y, L and R for buttons 1–6. Functions vary by game. Sleep is disabled.

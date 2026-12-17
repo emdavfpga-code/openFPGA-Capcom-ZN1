@@ -1,0 +1,27 @@
+<misterromdescription>
+  <name>Battle Arena Toshinden 2 (Europe)</name>
+  <setname>ts2</setname>
+  <rbf>CapcomZN1</rbf>
+  <year>1995</year>
+  <manufacturer>Capcom / Takara</manufacturer>
+  <rom index="0" zip="ts2.zip|coh1000c.zip|qsound_hle.zip|qsound.zip" md5="1b79a8e143fc5f90311cc3dc2a171ab3">
+    <!-- BIOS, region ROM, program and graphics banks -->
+    <part name="m534002c-13.ic353" crc="50033af6"/>
+    <part name="ts2e_04.2h" crc="7a3b535f"/>
+    <part name="ts2-05m.3h" crc="7f4228e2"/>
+    <part name="ts2-06m.4h" crc="67be6797"/>
+    <part name="ts2-07m.5h" crc="db73e2b8"/>
+    <part name="ts2-08m.2k" crc="01a48431"/>
+    <part name="ts2-09m.3k" crc="83f408de"/>
+    <part name="ts2-10m.4k" crc="ad90679a"/>
+    <part repeat="0xA00000">00</part>
+    <!-- Sound CPU and samples -->
+    <part name="ts2_02.2e" crc="2f45c461"/>
+    <part repeat="0x20000">FF</part>
+    <part name="ts2-01m.3b" crc="d7a505e0"/>
+    <!-- QSound DSP program (first 8 KB), then security keys -->
+    <part name="dl-1425.bin" crc="d6cf5ef5" length="0x2000"/>
+    <part name="cp01.ic652" crc="bb7ba033"/>
+    <part name="cp02" crc="40b0b697"/>
+  </rom>
+</misterromdescription>

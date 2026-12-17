@@ -1,0 +1,23 @@
+<misterromdescription>
+  <name>Gallop Racer (English)</name>
+  <setname>glpracr</setname>
+  <rbf>CapcomZN1</rbf>
+  <year>1996</year>
+  <manufacturer>Tecmo</manufacturer>
+  <rom index="0" zip="glpracr.zip|coh1000c.zip|qsound_hle.zip|qsound.zip" md5="0785154dc5efbe10379f10059e19b9c9">
+    <!-- BIOS, region ROM, program and graphics banks -->
+    <part name="m534002c-13.ic353" crc="50033af6"/>
+    <part name="gra_ep-eng.2h" crc="f3ab9c85"/>
+    <part name="gra-05m.3h" crc="78053700"/>
+    <part name="gra-06m.4h" crc="d73b392b"/>
+    <part name="gra-07m.5h" crc="acaefe3a"/>
+    <part repeat="0xC00000">00</part>
+    <!-- Sound CPU and samples -->
+    <part repeat="0x40000">FF</part>
+    <part repeat="0x400000">00</part>
+    <!-- QSound DSP program (first 8 KB), then security keys -->
+    <part name="dl-1425.bin" crc="d6cf5ef5" length="0x2000"/>
+    <part name="cp01.ic652" crc="bb7ba033"/>
+    <part name="cp05" crc="ae930900"/>
+  </rom>
+</misterromdescription>

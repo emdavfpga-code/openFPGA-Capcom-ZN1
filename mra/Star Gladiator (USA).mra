@@ -1,0 +1,26 @@
+<misterromdescription>
+  <name>Star Gladiator (USA)</name>
+  <setname>starglad</setname>
+  <rbf>CapcomZN1</rbf>
+  <year>1996</year>
+  <manufacturer>Capcom</manufacturer>
+  <rom index="0" zip="starglad.zip|coh1000c.zip|qsound_hle.zip|qsound.zip" md5="cc00cd3aa7c9ef7f1e059d681ab76daa">
+    <!-- BIOS, region ROM, program and graphics banks -->
+    <part name="m534002c-13.ic353" crc="50033af6"/>
+    <part name="ps1u_04.2h" crc="121fb234"/>
+    <part name="ps1-05m.3h" crc="8ad72c4f"/>
+    <part name="ps1-06m.4h" crc="95d8ed61"/>
+    <part name="ps1-07m.5h" crc="c06752db"/>
+    <part name="ps1-08m.2k" crc="381f9ded"/>
+    <part name="ps1-09m.3k" crc="bd894812"/>
+    <part name="ps1-10m.4k" crc="ff80c18a"/>
+    <!-- Sound CPU and samples -->
+    <part name="ps1_02a.2e" crc="b854df92"/>
+    <part name="ps1_03a.3e" crc="a2562fbb"/>
+    <part name="ps1-01m.3b" crc="0bfb17aa"/>
+    <!-- QSound DSP program (first 8 KB), then security keys -->
+    <part name="dl-1425.bin" crc="d6cf5ef5" length="0x2000"/>
+    <part name="cp01.ic652" crc="bb7ba033"/>
+    <part name="cp03" crc="27970400"/>
+  </rom>
+</misterromdescription>
