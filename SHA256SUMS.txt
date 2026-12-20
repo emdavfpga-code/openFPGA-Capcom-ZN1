@@ -1,2 +1,2 @@
-af71a4448d615de52cd82a0853ac28d766bef39c3e0f4d287f7b84ab7c71cdad  EmDav-Capcom-ZN1-Pocket-v0.3.1.zip
+80cb33fda7aa59273f224b04163d29c66bd33a8748cc446d55d269c6fde44dcc  EmDav-Capcom-ZN1-Pocket-v0.3.2.zip
 9ee91e2ae7864c00743b0123e2564a331c50e6d72541c722cfd208f7bb41a320  EmDav-Capcom-ZN1-Source-v0.3.0-r1.zip

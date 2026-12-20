@@ -2,11 +2,13 @@
 
 # Capcom ZN-1 for Analogue Pocket
 
-**EmDav · v0.3.1 · Early Release**
+**EmDav · v0.3.2 · Early Release**
 
 Five arcade games share one FPGA design. Each has its own **Arcade** entry. **Arcade Multi → Capcom ZN-1** opens a five-game menu. All five games were playtested on a physical Analogue Pocket with the same bitstream. All five also start from the Capcom ZN-1 menu on a physical Pocket in v0.3.1.
 
-[Download the Pocket package](https://github.com/emdavfpga-code/openFPGA-Capcom-ZN1/releases/download/v0.3.1/EmDav-Capcom-ZN1-Pocket-v0.3.1.zip) · [Source and release notes](https://github.com/emdavfpga-code/openFPGA-Capcom-ZN1/releases/tag/v0.3.1)
+[Download the Pocket package](https://github.com/emdavfpga-code/openFPGA-Capcom-ZN1/releases/download/v0.3.2/EmDav-Capcom-ZN1-Pocket-v0.3.2.zip) · [Source and release notes](https://github.com/emdavfpga-code/openFPGA-Capcom-ZN1/releases/tag/v0.3.2)
+
+**New in v0.3.2** · All five game instances include a matching MRA in the Pocket ZIP. The v0.3.1 bitstream, game settings and packed images are unchanged.
 
 ## Pocket screenshots
 
@@ -54,13 +56,13 @@ For manual installation, put each image in `Assets/capzn1/common/` for Arcade Mu
 
 ### Building with MRA files
 
-You can use the files in the [mra](mra) folder with [mra-tools-c](https://github.com/mist-devel/mra-tools-c) instead of `pack.py`. Both produce the same images.
+The Pocket release ZIP contains one same-name MRA beside each JSON in **Assets/capzn1/EmDav.CapcomZN1/**. No separate download is needed. You can use these files or the [repository copies](mra) with [mra-tools-c](https://github.com/mist-devel/mra-tools-c) instead of `pack.py`. Both produce the same images.
 
 1. Put the game ZIPs from the table, `coh1000c.zip` and `qsound_hle.zip` (containing `dl-1425.bin`) in one folder. Each game key must be inside one of the ZIPs. For Street Fighter EX, `cp04` can also come from `sfexp.zip`.
 2. Run the tool for each game. Replace `roms` with your ZIP folder and `D:/` with your card.
 
 ```powershell
-./mra.exe -v -z roms -O D:/Assets/capzn1/common "mra/Street Fighter EX Plus (USA).mra"
+./mra.exe -v -z roms -O D:/Assets/capzn1/common "D:/Assets/capzn1/EmDav.CapcomZN1/Street Fighter EX Plus.mra"
 ```
 
 3. Check for `MD5s match!`. If you see `part not found` or `md5 mismatch`, delete the output and check your files, because the tool saves the image even when it is wrong. A warning that `qsound.zip` was not found is normal if you use `qsound_hle.zip`.
