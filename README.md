@@ -82,3 +82,9 @@ The Pocket release ZIP contains one same-name MRA beside each JSON in **Assets/c
 Analogue Pocket port and packaging by **EmDav**. Based on [XelaNotPu's ZN-1 Capcom MiSTer core](https://github.com/XelaNotPu/ZN1-Capcom_MiSTer), [Robert Peip's PSX_MiSTer](https://github.com/MiSTer-devel/PSX_MiSTer) and [GuardianSoul's Pocket PlayStation work](https://github.com/GuardianSoul/openfpga-PlayStation). Thanks to Jose Tejada for JTDSP16, the T80 authors and the MiSTer contributors.
 
 The combined FPGA work is GPL-3.0-or-later. Individual components retain their notices. Download the **EmDav-Capcom-ZN1-Source-v0.3.0-r1.zip** release asset for the Quartus project and build instructions. Game titles, artwork and trademarks belong to their respective owners.
+
+## Support
+
+This core is free and always will be. If you'd like to support my Pocket porting work, you can [buy me a coffee](https://buymeacoffee.com/emdavfpgav).
+
+<a href="https://buymeacoffee.com/emdavfpgav"><img src="https://raw.githubusercontent.com/emdavfpga-code/openFPGA-Battletoads/1a2ee0d9f5565688d263b91995d32ef1c2679331/docs/images/buy-me-a-coffee-qr.png" alt="Buy Me a Coffee QR code" width="180"></a>
